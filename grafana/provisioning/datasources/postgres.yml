@@ -1,0 +1,18 @@
+apiVersion: 1
+
+datasources:
+  - name: StreamSight PostgreSQL
+    uid: streamsight-pg
+    type: grafana-postgresql-datasource
+    access: proxy
+    url: postgres:5432
+    user: grafana_reader
+    secureJsonData:
+      password: grafana_reader
+    jsonData:
+      database: streamsight
+      sslmode: disable
+      postgresVersion: 1700
+      timescaledb: false
+    isDefault: true
+    editable: false
