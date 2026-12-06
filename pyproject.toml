@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+pythonpath = ["spark", "producer"]
+testpaths = ["spark/tests", "producer/tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["spark", "producer"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
